@@ -1,0 +1,12 @@
+motif_id	frac_in_RPMI_enhancer	MM1S_only	both	consensus_pattern
+motif1	0.0	18	0	MM1S_only
+motif10	0.0	18	0	MM1S_only
+motif11	0.0	18	0	MM1S_only
+motif2	0.0	18	0	MM1S_only
+motif3	1.0	0	18	both
+motif4	1.0	0	18	both
+motif5	1.0	0	18	both
+motif6	0.0	18	0	MM1S_only
+motif7	1.0	0	18	both
+motif8	1.0	0	18	both
+motif9	0.0	18	0	MM1S_only

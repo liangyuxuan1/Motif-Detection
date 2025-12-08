@@ -1,0 +1,10 @@
+name	strand	Assay title	ontology_curie	biosample_name	biosample_type	biosample_life_stage	histone_mark	data_source	endedness	genetically_modified
+EFO:0005724 Histone ChIP-seq H2AFZ	.	Histone ChIP-seq	EFO:0005724	MM.1S	cell_line	adult	H2AFZ	encode	single	False
+EFO:0005724 Histone ChIP-seq H3F3A	.	Histone ChIP-seq	EFO:0005724	MM.1S	cell_line	adult	H3F3A	encode	single	False
+EFO:0005724 Histone ChIP-seq H3K27ac	.	Histone ChIP-seq	EFO:0005724	MM.1S	cell_line	adult	H3K27ac	encode	single	False
+EFO:0005724 Histone ChIP-seq H3K27me3	.	Histone ChIP-seq	EFO:0005724	MM.1S	cell_line	adult	H3K27me3	encode	single	False
+EFO:0005724 Histone ChIP-seq H3K4me1	.	Histone ChIP-seq	EFO:0005724	MM.1S	cell_line	adult	H3K4me1	encode	single	False
+EFO:0005724 Histone ChIP-seq H3K4me2	.	Histone ChIP-seq	EFO:0005724	MM.1S	cell_line	adult	H3K4me2	encode	single	False
+EFO:0005724 Histone ChIP-seq H3K4me3	.	Histone ChIP-seq	EFO:0005724	MM.1S	cell_line	adult	H3K4me3	encode	single	False
+EFO:0005724 Histone ChIP-seq H3K79me2	.	Histone ChIP-seq	EFO:0005724	MM.1S	cell_line	adult	H3K79me2	encode	single	False
+EFO:0005724 Histone ChIP-seq H3K9ac	.	Histone ChIP-seq	EFO:0005724	MM.1S	cell_line	adult	H3K9ac	encode	single	False

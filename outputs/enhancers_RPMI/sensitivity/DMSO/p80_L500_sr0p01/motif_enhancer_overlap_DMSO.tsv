@@ -1,0 +1,12 @@
+chrom	start	end	motif_id	in_MM1S_enhancer	in_RPMI_enhancer	overlap_pattern
+chrX	107675322	107675334	motif1	True	False	MM1S_only
+chrX	107675383	107675395	motif2	True	False	MM1S_only
+chrX	107675921	107675933	motif3	True	True	both
+chrX	107676069	107676081	motif4	True	True	both
+chrX	107685227	107685239	motif5	True	True	both
+chrX	107685587	107685599	motif6	True	False	MM1S_only
+chrX	107701952	107701964	motif7	True	True	both
+chrX	107702072	107702084	motif8	True	True	both
+chrX	107711827	107711839	motif9	True	False	MM1S_only
+chrX	107713471	107713483	motif10	True	False	MM1S_only
+chrX	107715840	107715852	motif11	True	False	MM1S_only
