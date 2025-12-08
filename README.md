@@ -163,7 +163,15 @@ Relevant code: heatmap builder `Step04_in_silico_vs_experiment_new.py:195-447`, 
 Experiments were run on an AMD EPYC 7502 (32 cores, 64 threads) workstation with 512 GB RAM, using AlphaGenome through a 1 GbE network connection.
 
 ## Citation
-If you use this code or pipeline, please cite this repository and AlphaGenome. BibTeX entries will be provided upon publication.
+If you use this code or pipeline, please cite our paper. BibTeX entries will be provided upon publication.
+
+```bibtex
+@article{Liang2025_FunctionalMotifAblation,
+  author  = {Liang, Yuxuan and Dziadowicz, Sebastian A. and Wang, Lei and Hu, Gangqing and Yan, Pingkun and Wang, Ge},
+  title   = {Functional Motif Detection via In Silico Ablation Using AlphaGenome},
+  year    = {2025},
+  note    = {Manuscript under review}
+}
 
 ## License
 See `LICENSE`.
