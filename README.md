@@ -173,8 +173,5 @@ If you use this code or pipeline, please cite our paper. BibTeX entries will be 
   note    = {Manuscript under review}
 }
 
-
-
-
 ## License
 See `LICENSE`.
