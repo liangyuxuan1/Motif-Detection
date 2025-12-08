@@ -1,0 +1,33 @@
+experiment_name: "Prediction"
+gene: "TSC22D3"
+
+alpha_genome:
+  api_key: "YOUR_API_KEY_HERE"          # Replace with your own API key, ALPHAGENOME_API_KEY environment variable can also be used
+  ontology_terms: ["EFO:0005724"]       # MM.1S
+  ontology_label: "MM.1S"
+  window_size: "SEQUENCE_LENGTH_1MB"
+  sequence_length: 1000000              # will be checked against dna_client
+  fasta_path: "inputs/reference_genomes/hg38.fa"
+  output_dir: "outputs"
+  output_types: CHIP_HISTONE            # only one type
+  # output_types:                       # can be multiple types (e.g. CHIP_HISTONE, ATAC)
+  #   - CHIP_HISTONE
+  #   - ATAC
+  tracks: ["H3K27ac"]
+
+motif_scan:
+  motifs_tsv: "inputs/fimo/motifs.tsv"
+  pvalue_threshold: 0.001
+  pwm_id: "MA0466.1"
+  tf_name: "CEBPB"
+
+ablation:
+  shift_bp: 0
+  smooth_win_bp: 128
+  half_u_bp: 250
+  eps: 0.000001
+  half_bins: 4
+  plot_radius_bp: 5000
+  num_controls: 3000
+  max_trails_per_control: 2000
+  random_seed: 42
