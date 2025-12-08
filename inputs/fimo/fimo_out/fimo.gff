@@ -1,0 +1,20 @@
+##gff-version 3
+chrX	fimo	nucleotide_motif	107676070	107676081	39.7	-	.	Name=MA0466.3_chrX-;Alias=CEBPB;ID=MA0466.3-CEBPB-1-chrX;pvalue=0.000106;qvalue=0.962;sequence=TGTTGTGTAACC;
+chrX	fimo	nucleotide_motif	107676070	107676081	39.6	+	.	Name=MA0466.3_chrX+;Alias=CEBPB;ID=MA0466.3-CEBPB-2-chrX;pvalue=0.000109;qvalue=0.962;sequence=ggttacacaaca;
+chrX	fimo	nucleotide_motif	107675922	107675933	37.3	+	.	Name=MA0466.3_chrX+;Alias=CEBPB;ID=MA0466.3-CEBPB-3-chrX;pvalue=0.000185;qvalue=1;sequence=aattgcgacatc;
+chrX	fimo	nucleotide_motif	107675922	107675933	37.2	-	.	Name=MA0466.3_chrX-;Alias=CEBPB;ID=MA0466.3-CEBPB-4-chrX;pvalue=0.00019;qvalue=1;sequence=GATGTCGCAATT;
+chrX	fimo	nucleotide_motif	107675384	107675395	33.7	-	.	Name=MA0466.3_chrX-;Alias=CEBPB;ID=MA0466.3-CEBPB-5-chrX;pvalue=0.000424;qvalue=1;sequence=TATTACCCAAGT;
+chrX	fimo	nucleotide_motif	107675384	107675395	31.9	+	.	Name=MA0466.3_chrX+;Alias=CEBPB;ID=MA0466.3-CEBPB-6-chrX;pvalue=0.000637;qvalue=1;sequence=acttgggtaata;
+chrX	fimo	nucleotide_motif	107675323	107675334	30.3	+	.	Name=MA0466.3_chrX+;Alias=CEBPB;ID=MA0466.3-CEBPB-7-chrX;pvalue=0.000921;qvalue=1;sequence=ggctgtgcaaca;
+chrX	fimo	nucleotide_motif	107685588	107685599	 43	+	.	Name=MA0466.3_chrX+;Alias=CEBPB;ID=MA0466.3-CEBPB-1-chrX;pvalue=4.99e-05;qvalue=0.882;sequence=agtggcgcaatc;
+chrX	fimo	nucleotide_motif	107685588	107685599	 43	-	.	Name=MA0466.3_chrX-;Alias=CEBPB;ID=MA0466.3-CEBPB-2-chrX;pvalue=4.99e-05;qvalue=0.882;sequence=GATTGCGCCACT;
+chrX	fimo	nucleotide_motif	107685228	107685239	31.2	-	.	Name=MA0466.3_chrX-;Alias=CEBPB;ID=MA0466.3-CEBPB-3-chrX;pvalue=0.000766;qvalue=1;sequence=GCTTTTGCAAGG;
+chrX	fimo	nucleotide_motif	107685228	107685239	31.1	+	.	Name=MA0466.3_chrX+;Alias=CEBPB;ID=MA0466.3-CEBPB-4-chrX;pvalue=0.000777;qvalue=1;sequence=CCTTGCAAAAGC;
+chrX	fimo	nucleotide_motif	107701953	107701964	31.5	-	.	Name=MA0466.3_chrX-;Alias=CEBPB;ID=MA0466.3-CEBPB-1-chrX;pvalue=0.000708;qvalue=1;sequence=TACTGCACAACA;
+chrX	fimo	nucleotide_motif	107702073	107702084	30.6	-	.	Name=MA0466.3_chrX-;Alias=CEBPB;ID=MA0466.3-CEBPB-2-chrX;pvalue=0.000878;qvalue=1;sequence=TATTGCCTCATT;
+chrX	fimo	nucleotide_motif	107711828	107711839	36.3	-	.	Name=MA0466.3_chrX-;Alias=CEBPB;ID=MA0466.3-CEBPB-1-chrX;pvalue=0.000234;qvalue=1;sequence=GGTTTCGCCATG;
+chrX	fimo	nucleotide_motif	107711828	107711839	36.2	+	.	Name=MA0466.3_chrX+;Alias=CEBPB;ID=MA0466.3-CEBPB-2-chrX;pvalue=0.000237;qvalue=1;sequence=catggcgaaacc;
+chrX	fimo	nucleotide_motif	107713472	107713483	33.1	-	.	Name=MA0466.3_chrX-;Alias=CEBPB;ID=MA0466.3-CEBPB-1-chrX;pvalue=0.000485;qvalue=1;sequence=TGTTTTGTAATT;
+chrX	fimo	nucleotide_motif	107713472	107713483	33.1	+	.	Name=MA0466.3_chrX+;Alias=CEBPB;ID=MA0466.3-CEBPB-2-chrX;pvalue=0.000489;qvalue=1;sequence=AATTACAAAACA;
+chrX	fimo	nucleotide_motif	107715841	107715852	33.1	-	.	Name=MA0466.3_chrX-;Alias=CEBPB;ID=MA0466.3-CEBPB-1-chrX;pvalue=0.000491;qvalue=1;sequence=GCTTATGTAACT;
+chrX	fimo	nucleotide_motif	107715841	107715852	 33	+	.	Name=MA0466.3_chrX+;Alias=CEBPB;ID=MA0466.3-CEBPB-2-chrX;pvalue=0.000502;qvalue=1;sequence=AGTTACATAAGC;

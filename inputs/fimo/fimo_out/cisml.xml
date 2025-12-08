@@ -1,0 +1,182 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<!-- Document definition -->
+<!-- http://zlab.bu.edu/~phaverty/SupplementalData/CisML/cisml.dtd -->
+<!DOCTYPE cis-element-search[
+<!ELEMENT cis-element-search (program-name, parameters, (pattern | multi-pattern-scan)*)>
+<!ELEMENT program-name (#PCDATA)>
+<!ELEMENT parameters (
+  pattern-file, 
+  sequence-file, 
+  background-seq-file?,
+  pattern-pvalue-cutoff?,
+  sequence-pvalue-cutoff?,
+  site-pvalue-cutoff?,
+  sequence-filtering,
+  ANY*
+ )>
+<!ELEMENT command-line (#PCDATA)>
+<!ELEMENT pattern-file (#PCDATA)>
+<!ELEMENT sequence-file (#PCDATA)>
+<!ELEMENT background-seq-file (#PCDATA)>
+<!ELEMENT pattern-pvalue-cutoff (#PCDATA)>
+<!ELEMENT sequence-pvalue-cutoff (#PCDATA)>
+<!ELEMENT site-pvalue-cutoff (#PCDATA)>
+<!ELEMENT sequence-filtering EMPTY>
+<!ELEMENT multi-pattern-scan (pattern+, ANY*)>
+<!ELEMENT pattern (scanned-sequence+, ANY*)>
+<!ELEMENT scanned-sequence (matched-element*, ANY*)>
+<!ELEMENT matched-element (sequence)>
+<!ELEMENT sequence (#PCDATA)>
+<!ATTLIST cis-element-search
+xmlns:xsi CDATA #IMPLIED
+xmlns:mem CDATA #IMPLIED
+xsi:schemaLocation CDATA #IMPLIED
+>
+<!ATTLIST sequence-filtering
+on-off CDATA #REQUIRED
+type CDATA #IMPLIED
+>
+<!ATTLIST multi-pattern-scan
+score CDATA #IMPLIED
+pvalue CDATA #IMPLIED
+>
+<!ATTLIST pattern
+accession CDATA #REQUIRED
+name CDATA #REQUIRED
+pvalue CDATA #IMPLIED
+score CDATA #IMPLIED
+db CDATA #IMPLIED
+lsid CDATA #IMPLIED
+>
+<!ATTLIST scanned-sequence
+accession CDATA #REQUIRED
+name CDATA #REQUIRED
+score CDATA #IMPLIED
+pvalue CDATA #IMPLIED
+length CDATA #IMPLIED
+db CDATA #IMPLIED
+lsid CDATA #IMPLIED
+>
+<!ATTLIST matched-element
+start CDATA #REQUIRED
+stop CDATA #REQUIRED
+score CDATA #IMPLIED
+pvalue CDATA #IMPLIED
+clusterid CDATA #IMPLIED
+>
+
+]>
+<cis-element-search
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://zlab.bu.edu/schema/cisml cisml.xsd"
+  xmlns="http://zlab.bu.edu/schema/cisml"
+  xmlns:mem="http://noble.gs.washington.edu/meme"
+>
+<program-name>fimo</program-name>
+<parameters>
+<command-line>fimo --oc ./inputs/fimo/fimo_out --thresh 1e-3 ./inputs/fimo/MA0466.3.meme ./inputs/fimo/H3K27ac_MM1S_peaks.fa</command-line>
+<pattern-file>./inputs/fimo/MA0466.3.meme</pattern-file>
+<sequence-file>./inputs/fimo/H3K27ac_MM1S_peaks.fa</sequence-file>
+<site-pvalue-cutoff>0.001</site-pvalue-cutoff>
+<sequence-filtering on-off="off"/>
+</parameters>
+<pattern accession="MA0466.3" name="CEBPB">
+<scanned-sequence accession="chrX" name="chrX">
+<matched-element start="107676081" stop="107676070" score="6.79592" pvalue="0.000106">
+<sequence>TGTTGTGTAACC</sequence>
+<mem:qvalue>0.962</mem:qvalue>
+</matched-element>
+<matched-element start="107676070" stop="107676081" score="6.71429" pvalue="0.000109">
+<sequence>ggttacacaaca</sequence>
+<mem:qvalue>0.962</mem:qvalue>
+</matched-element>
+<matched-element start="107675922" stop="107675933" score="4.7551" pvalue="0.000185">
+<sequence>aattgcgacatc</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="107675933" stop="107675922" score="4.67347" pvalue="0.00019">
+<sequence>GATGTCGCAATT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="107675395" stop="107675384" score="1.18367" pvalue="0.000424">
+<sequence>TATTACCCAAGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="107675384" stop="107675395" score="-0.857143" pvalue="0.000637">
+<sequence>acttgggtaata</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="107675323" stop="107675334" score="-2.67347" pvalue="0.000921">
+<sequence>ggctgtgcaaca</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="chrX" name="chrX">
+</scanned-sequence>
+<scanned-sequence accession="chrX" name="chrX">
+<matched-element start="107685588" stop="107685599" score="9.38776" pvalue="4.99e-05">
+<sequence>agtggcgcaatc</sequence>
+<mem:qvalue>0.882</mem:qvalue>
+</matched-element>
+<matched-element start="107685599" stop="107685588" score="9.38776" pvalue="4.99e-05">
+<sequence>GATTGCGCCACT</sequence>
+<mem:qvalue>0.882</mem:qvalue>
+</matched-element>
+<matched-element start="107685239" stop="107685228" score="-1.71429" pvalue="0.000766">
+<sequence>GCTTTTGCAAGG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="107685228" stop="107685239" score="-1.83673" pvalue="0.000777">
+<sequence>CCTTGCAAAAGC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="chrX" name="chrX">
+</scanned-sequence>
+<scanned-sequence accession="chrX" name="chrX">
+</scanned-sequence>
+<scanned-sequence accession="chrX" name="chrX">
+<matched-element start="107701964" stop="107701953" score="-1.32653" pvalue="0.000708">
+<sequence>TACTGCACAACA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="107702084" stop="107702073" score="-2.44898" pvalue="0.000878">
+<sequence>TATTGCCTCATT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="chrX" name="chrX">
+<matched-element start="107711839" stop="107711828" score="3.69388" pvalue="0.000234">
+<sequence>GGTTTCGCCATG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="107711828" stop="107711839" score="3.65306" pvalue="0.000237">
+<sequence>catggcgaaacc</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="chrX" name="chrX">
+<matched-element start="107713483" stop="107713472" score="0.489796" pvalue="0.000485">
+<sequence>TGTTTTGTAATT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="107713472" stop="107713483" score="0.44898" pvalue="0.000489">
+<sequence>AATTACAAAACA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="chrX" name="chrX">
+<matched-element start="107715852" stop="107715841" score="0.428571" pvalue="0.000491">
+<sequence>GCTTATGTAACT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="107715841" stop="107715852" score="0.346939" pvalue="0.000502">
+<sequence>AGTTACATAAGC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="chrX" name="chrX">
+</scanned-sequence>
+<mem:has-qvalues>yes</mem:has-qvalues>
+</pattern>
+</cis-element-search>
