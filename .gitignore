@@ -1,3 +1,15 @@
+inputs/reference_genomes/
+inputs/bw_data/
+inputs/fimo/*.bigwig
+
+pred_tracks/
+outputs/experimental_peak_analysis/
+
+~*
+
+.DS_Store
+.Rhistory
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
